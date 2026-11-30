@@ -22,7 +22,8 @@ Recent Work Experience
   * Washington State University
   * Duties included:
     * Primary or co-investigator for projects involving geospatial analysis or remote sensing related to environmental conservation and sustainable land and resource management.
-    * Current topics include climate-adaptive post-fire forest recovery and multiscale mapping of wildlife habitat characteristics across landscapes.
+    * Current projects include evaluating the hydrologic effects of beaver mimicry in stream restoration, multiscale mapping of wildlife habitat characteristics or ecosystem condition across landscapes
+    * Collaborate with conservation practitioners and agency personnel to produce actionable science
     * Lead instructor for three undergraduate courses: Field Methods for Careers in the Natural Sciences, Conservation Biology, Restoration Ecology
 
 * 2020-2024: Postdoctoral Research Associate
@@ -41,6 +42,8 @@ Research Themes
 
 Recent Publications
 ======
+* Kandelati, A.N., Stahl, A.T., Yan, Y., Chaudhary, S., Van Vleet, S., Gharsallaoui, M.A., Doppa J.R., Gustafson D., Kok, H., Rajagopalan, K. 2027. Regional-scale field-level estimation and mapping of tillage practices in areas with crop diversity. Remote Sensing of Environment 349:115781. https://doi.org/10.1016/j.rse.2026.115781
+* Ferreira A., Shipley L., Stahl A.T., Camp M.C., Meddens, A.J.H., Ransom, J.I. 2026. Long-term monitoring of talus microclimates portrays crevices as critical thermal refuge for vulnerable alpine species. Arctic, Antarctic, and Alpine Research. https://doi.org/10.1080/15230430.2026.2661117
 * Ferreira A., Shipley L., Stahl A.T., Camp M., & Meddens A.J.H. 2025. Handheld photogrammetry advances capabilities to systematically characterize broken-rock habitat. Wildlife Society Bulletin. <a href="https://doi.org/10.1002/wsb.1613">https://doi.org/10.1002/wsb.1613</a>
 * Stahl, A., Yorgey, G., Peters, R.T. 2024. Methods of estimating crop evapotranspiration with remote sensing: advantages and limitations. WSU Extension. <a href="https://pubs.extension.wsu.edu/methods-of-estimating-crop-evapotranspiration-with-remote-sensing-advantages-and-limitations">https://pubs.extension.wsu.edu/methods-of-estimating-crop-evapotranspiration-with-remote-sensing-advantages-and-limitations</a>
 * Hicke, J.A.; Bright, B.C.; Hanavan, R.P.; Hudak, A.T.; Meddens, A.J.H.; Shrestha, A.; Stahl, A.T. 2024. Remote sensing of forest insect and disease outbreaks in the western United States: Tree, stand, and landscape responses and technologies and methods for detection and attribution. RMRS-GTR-443. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 92 p. <a href="https://doi.org/10.2737/RMRS-GTR-443">https://doi.org/10.2737/RMRS-GTR-443</a>
