@@ -60,7 +60,7 @@ Recent Publications
 
 Talks
 ======
-*Stahl, A., Fremier, A.K., Boylan, R., Mulligan, M., 2026. Low-Cost DIY Environmental Sensors for Practitioner-Led Monitoring of the Hydrological Effectiveness of Beaver Related Restoration. American Geophysical Union Annual Meeting, San Francisco, CA.
+* Stahl, A., Fremier, A.K., Boylan, R., Mulligan, M., 2026. Low-Cost DIY Environmental Sensors for Practitioner-Led Monitoring of the Hydrological Effectiveness of Beaver Related Restoration. American Geophysical Union Annual Meeting, San Francisco, CA.
 * Stahl, A., Hooper, D. and Tershy, A., 2025. Links between governance and riparian restoration to improve water quality in the Nooksack River watershed, Washington State USA. 7th International Symposium on River Science.
 * Stahl, A.T., 2025. Views from above: detecting ecosystem characteristics with imagery. Marilyn & James Hyde Seminar, Dept. of Entomology, Washington State University.
 * Stahl, A.T. and Meddens, A., 2025. Post-fire Recovery Decision Support Platform: A multi-scale decision support platform for adaptive management of post-fire landscapes. Northern Blues Restoration Partnership Annual Working Meeting. Baker City, OR.
